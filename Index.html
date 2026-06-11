@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mini Trello</title>
+    <link rel="stylesheet" href="Style.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+
+    <header>
+        <h1>Mini Trello Board</h1>
+        <button id="clearBtn">Clear All</button>
+    </header>
+    <video autoplay muted loop class="bg-video">
+        <source src="img/WhatsApp Video 2026-06-11 at 12.07.21.mp4" type="video/mp4">
+    </video>
+    <div class="task-form">
+        <input
+            type="text"
+            id="taskInput"
+            placeholder="Enter task...">
+
+        <input
+            type="date"
+            id="dueDateInput">
+        <button id="addBtn">Add Task</button>
+    </div>
+
+    <div class="board">
+        <div class="column">
+            <h2>To Do</h2>
+            <div id="todoList"></div>
+        </div>
+
+        <div class="column">
+            <h2>Doing</h2>
+            <div id="doingList"></div>
+        </div>
+
+        <div class="column">
+            <h2>Done</h2>
+            <div id="doneList"></div>
+        </div>
+
+    </div>
+
+    <script src="javascript.js"></script>
+</body>
+</html>
